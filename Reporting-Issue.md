@@ -1,4 +1,4 @@
-Reporting Issues on SerpApi Public Roadmap
+Reporting Issues on Scrappa Public Roadmap
 Before you report:
 
 Search existing issues: Use the search bar to see if your problem has already been reported. If you find a relevant issue, you can upvote it with a thumbs up and leave a comment with any additional details.
